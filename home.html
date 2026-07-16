@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sankpal Cafe - Pure Veg Family Restaurant in Belagavi</title>
+<meta name="description" content="Sankpal Cafe is a pure veg family restaurant in Belagavi offering authentic Indian food, takeaway, delivery, catering, and Heritage Hall booking.">
+<meta name="keywords" content="Sankpal Cafe, pure veg restaurant Belagavi, family restaurant Belagavi, Heritage Hall booking, Sankpal Cafe menu">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="index.html" aria-label="Sankpal Cafe Home">
+    <img class="nav-logo-img" src="SANKPAL_CAFE_LOGO-removebg-preview.png" alt="Sankpal Cafe Logo">
+    <div class="nav-logo-text">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Pure Veg · Heritage Hall</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <!-- <li><a href="reviews.html">Reviews</a></li> -->
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <button class="hamburger" onclick="toggleMenu()" id="hamburger" type="button" aria-label="Open navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html" onclick="closeMenu()">Home</a>
+  <a href="about.html" onclick="closeMenu()">About</a>
+  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="menu.html" onclick="closeMenu()">Menu</a>
+  <a href="gallery.html" onclick="closeMenu()">Gallery</a>
+  <!-- <a href="reviews.html" onclick="closeMenu()">Reviews</a> -->
+  <a href="booking.html" onclick="closeMenu()">Book Now</a>
+</div>
+
+<!-- HERO -->
+<section id="hero" class="home-hero">
+  <video class="hero-bg" autoplay muted defaultmuted loop playsinline preload="auto" poster="cafeexterior.jpeg">
+    <source src="Intopage.MP4" type="video/mp4">
+  </video>
+  <div class="hero-video-overlay"></div>
+  <div class="hero-content fade-up">
+    <img class="hero-brand-logo" src="SANKPAL_CAFE_LOGO-removebg-preview.png" alt="Sankpal Cafe Logo">
+    <span class="hero-badge">4.7 Star Rated · Pure Veg Family Restaurant</span>
+    <h1 class="hero-title">Authentic Pure Veg Dining Experience in Belagavi</h1>
+    <p class="hero-sub">Delicious vegetarian food, warm service, takeaway, delivery, and a welcoming family-friendly atmosphere on NH-4.</p>
+    <div class="hero-btns">
+      <a href="menu.html" class="btn-primary">View Menu</a>
+      <a href="https://wa.me/916363333749?text=Hello%20Sankpal%20Cafe,%20I%20would%20like%20to%20order%20food." class="btn-outline" target="_blank" rel="noopener">Call Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="home-intro">
+  <div class="home-intro-copy fade-up">
+    <span class="section-label">Belagavi's Pure Veg Stop</span>
+    <h2 class="section-title">Made for families, quick meals, and comforting vegetarian classics.</h2>
+    <div class="gold-divider"></div>
+    <p class="section-desc">Sankpal Cafe brings together fresh ingredients, efficient service, and familiar Indian flavours in a polished, approachable dining experience.</p>
+    <a href="about.html" class="home-text-link">Know more about us</a>
+  </div>
+  <div class="home-feature-card fade-up">
+    <img src="unnamed.webp" alt="Sankpal Cafe dining area" loading="lazy">
+    <div class="home-feature-caption">
+      <span>Trusted by Local Guests</span>
+      <p>Known for authentic pure vegetarian cuisine, warm hospitality, and memorable family dining experiences.</p>
+    </div>
+  </div>
+</section>
+
+ <!-- stript -->
+<div id="stats">
+  <div class="stats-grid">
+    <div class="stat-item fade-up"><div class="stat-num">4.7★</div><div class="stat-label">Star Rating</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">239+</div><div class="stat-label">Happy Reviews</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">100%</div><div class="stat-label">Pure Veg</div></div>
+    <div class="stat-item fade-up"><div class="stat-num">3-in-1</div><div class="stat-label">Dine · Takeaway · Delivery</div></div>
+  </div>
+</div>
+
+<!-- QUICK LINKS -->
+<section class="home-quick">
+  <div class="home-section-head fade-up">
+    <span class="section-label">Plan Your Visit</span>
+    <h2 class="section-title">Everything you need is one click away.</h2>
+    <div class="gold-divider center"></div>
+  </div>
+  <div class="home-cards-grid">
+    <a class="home-info-card home-link-card home-menu-card fade-up" href="menu.html">
+      <span class="quick-card-badge">Full veg menu</span>
+      <h3>Explore Menu</h3>
+      <p>Browse South Indian, North Indian, Chinese, juices, and our full menu </p>
+      <span class="quick-card-action">View Menu</span>
+    </a>
+    <a class="home-info-card home-link-card home-hall-card fade-up" href="booking.html#booking">
+      <span class="quick-card-badge">Most booked venue</span>
+      <h3>Book Heritage Hall</h3>
+      <p>Send an enquiry for birthdays, family events, meetings, and celebrations.</p>
+      <span class="quick-card-action">Reserve Hall</span>
+    </a>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <span class="section-label">What Guests Say</span>
+  <h2 class="section-title">Customer <em>Testimonials</em></h2>
+  <div class="gold-divider center"></div>
+  <p class="section-desc" style="margin-left: auto; margin-right: auto; text-align: center;">Real experiences from our beloved guests and diners.</p>
+    <div class="reviews-grid fade-up">
+    <div></div>
+    <div class="review-card row1"><div class="review-stars">★★★★★</div><div class="review-text">"Awesome food quality and excellent staff service. The hospitality is top-notch — feels like dining at home with the warmth of a professional restaurant."</div><div class="reviewer-row"><div class="reviewer-avatar">R</div><div><div class="reviewer-name">Rahul M.</div><div class="reviewer-date">Google Review · 5 Stars</div></div></div></div>
+    <div class="review-card row1"><div class="review-stars">★★★★★</div><div class="review-text">"Staff went above and beyond attentive and knowledgeable made excellent recommendations felt thoughtful glasses were never empty"</div><div class="reviewer-row"><div class="reviewer-avatar">V</div><div><div class="reviewer-name">Vinayak Nippani</div><div class="reviewer-date">Google Review · 5 Stars</div></div></div></div>
+    <div class="review-card row1"><div class="review-stars">★★★★☆</div><div class="review-text">"I really enjoyed the food. It was cooked perfectly and the packing was very clean and professional. It made my dinner feel special.10/10"</div><div class="reviewer-row"><div class="reviewer-avatar">D</div><div><div class="reviewer-name">Deepak kumar</div><div class="reviewer-date">Zomato· 5 Stars</div></div></div></div>
+    <div class="review-card row1"><div class="review-stars">★★★★★</div><div class="review-text">"Welcoming nature of the staff, Tea was awesome, We tried poha and shavige bath … was mouth licking. Very much affordable. We just given 90 rupees for all these.One more important point-the ladies bathroom was well maintained and clean"</div><div class="reviewer-row"><div class="reviewer-avatar">s</div><div><div class="reviewer-name">Shree K</div><div class="reviewer-date">Google· 5 Stars</div></div></div></div>
+    <div class="review-card row1"><div class="review-stars">★★★★★</div><div class="review-text">"Great food, loved the North Indian dishes and the ambience. The paneer dishes were absolutely delicious. Will definitely visit again with family!"</div><div class="reviewer-row"><div class="reviewer-avatar">P</div><div><div class="reviewer-name">Priya S.</div><div class="reviewer-date">Google Review · 5 Stars</div></div></div></div>
+    <div class="review-card row2"><div class="review-stars">★★★★★</div><div class="review-text">"Best atmosphere and food. The lemon coriander soup was excellent — perfectly flavoured and piping hot. The staff were very welcoming and attentive throughout."</div><div class="reviewer-row"><div class="reviewer-avatar">A</div><div><div class="reviewer-name">Akshay K.</div><div class="reviewer-date">Google Review · 5 Stars</div></div></div></div>
+    <div class="review-card row2"><div class="review-stars">★★★★☆</div><div class="review-text">"Welcoming staff and delicious breakfast options. The dosas were crispy and served quickly. A great stop on NH-4 for anyone travelling through Belagavi."</div><div class="reviewer-row"><div class="reviewer-avatar">S</div><div><div class="reviewer-name">Savita D.</div><div class="reviewer-date">Google Review · 4 Stars</div></div></div></div>
+    <div class="review-card row2"><div class="review-stars">★★★★★</div><div class="review-text">"It's a great spot for relaxed meal and comfortable atmosphere,  the juices is wat i liked the most ."</div><div class="reviewer-row"><div class="reviewer-avatar">S</div><div><div class="reviewer-name">Subhash Yenagi.</div><div class="reviewer-date">Google Review · 5 Stars</div></div></div></div>
+    <div class="review-card row2"><div class="review-stars">★★★★★</div><div class="review-text">"One of the best restaurants in Belgaum. They provide the best quality and quantity of food for a very reasonable price, Very nice ambience, Good for family and friends."</div><div class="reviewer-row"><div class="reviewer-avatar">S</div><div><div class="reviewer-name">Shashi.</div><div class="reviewer-date">Zomato Review · 5 Stars</div></div></div></div>
+    <div class="review-card row2"><div class="review-stars">★★★★★</div><div class="review-text">"Value for money, Good quantity and great taste. Friendly staff made the experience even better."</div><div class="reviewer-row"><div class="reviewer-avatar">A</div><div><div class="reviewer-name">Aditya patil</div><div class="reviewer-date">Swiggy Review · 5 Stars</div></div></div></div>
+
+  </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<!-- <section class="home-why">
+  <div class="home-section-head fade-up">
+    <span class="section-label">Why Choose Us</span>
+    <h2 class="section-title">Premium comfort, everyday pricing.</h2>
+    <div class="gold-divider center"></div>
+  </div>
+  <div class="home-cards-grid">
+    <article class="home-info-card fade-up">
+      <h3>100% Pure Vegetarian</h3>
+      <p>Freshly prepared vegetarian dishes for every age group, served with care.</p>
+    </article>
+    <article class="home-info-card fade-up">
+      <h3>Family Friendly</h3>
+      <p>Comfortable, inclusive space for families, groups, and celebrations.</p>
+    </article>
+    <article class="home-info-card fade-up">
+      <h3>Dine-In, Takeaway & Delivery</h3>
+      <p>Enjoy Sankpal Cafe your way, whether you are stopping by or ordering in.</p>
+    </article>
+  </div>
+</section> -->
+
+<!--
+=======================================================
+  SILVERBILL RESORTS — "Our Resort Partner" Section
+  Paste the HTML inside your <body> where you want it.
+  Paste the CSS inside your <head> or existing stylesheet.
+  Paste the JS before </body>.
+=======================================================
+-->
+
+<!-- ===== PASTE THIS HTML WHERE YOU WANT THE SECTION ===== -->
+
+<section class="sbr-section" id="resort-partner">
+
+  <!-- Section Header -->
+  <div class="sbr-header">
+    <span class="sbr-eyebrow">Exclusive Booking Partner</span>
+    <h2 class="sbr-title">Our Resort Partner</h2>
+    <p class="sbr-subtitle">Nature, Comfort &amp; Memorable Moments</p>
+    <div class="sbr-divider"><span></span><i>✦</i><span></span></div>
+  </div>
+
+  <!-- Resort Hero Banner -->
+  <div class="sbr-hero">
+    <div class="sbr-hero-overlay"></div>
+    <div class="sbr-hero-content">
+      <h3 class="sbr-resort-name">Silverbill Resorts Pvt Ltd</h3>
+      <p class="sbr-resort-loc">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Ganeshgudi, Dandeli, Karnataka
+      </p>
+      <p class="sbr-resort-tag">Perfect for Family Trips · Group Stays · Events</p>
+    </div>
+    <!-- Decorative star rating badge -->
+    <div class="sbr-stars">
+      <span>★★★★★</span>
+      <small>Premium Resort</small>
+    </div>
+  </div>
+
+  <!-- Feature Cards Grid -->
+  <div class="sbr-cards">
+
+    <div class="sbr-card sbr-reveal">
+      <div class="sbr-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v11m18-11v11M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v1H3V7zM1 18h22M5 11h3m3 0h3m3 0h1M5 15h3m3 0h3m3 0h1"/></svg>
+      </div>
+      <h4>Rooms &amp; Stay</h4>
+      <ul class="sbr-list">
+        <li>Premium Rooms</li>
+        <li>Geodesic Domes</li>
+        <li>Wooden Cottages</li>
+        <li>Dormitory</li>
+        <li>Day Boarders</li>
+      </ul>
+    </div>
+
+    <div class="sbr-card sbr-reveal">
+      <div class="sbr-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+      </div>
+      <h4>Buffet Dining</h4>
+      <ul class="sbr-list">
+        <li>Evening Hi-Tea &amp; Snacks</li>
+        <li>Buffet Dinner</li>
+        <li>Morning Tea / Coffee</li>
+        <li>Buffet Breakfast</li>
+      </ul>
+    </div>
+
+    <div class="sbr-card sbr-reveal">
+      <div class="sbr-card-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <h4>Activities</h4>
+      <ul class="sbr-list">
+        <li>Fire Camp · Boating</li>
+        <li>Kayaking · Swimming</li>
+        <li>Jungle Trekking</li>
+        <li>River Swimming</li>
+        <li>Rain Dance</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Photo Gallery Strip -->
+  <div class="sbr-gallery">
+    <div class="sbr-gallery-item sbr-reveal" style="background-image: url('WhatsApp Image 2026-06-11 at 10.51.07 PM (6).jpeg');">
+      <div class="sbr-gallery-label">Forest Retreat</div>
+    </div>
+    <div class="sbr-gallery-item sbr-reveal" style="background-image: url('WhatsApp Image 2026-06-11 at 10.51.06 PM (5).jpeg');">
+      <div class="sbr-gallery-label">Premium Rooms</div>
+    </div>
+    <div class="sbr-gallery-item sbr-reveal" style="background-image: url('WhatsApp Image 2026-06-11 at 10.51.07 PM (9).jpeg');">
+      <div class="sbr-gallery-label">Resort Pool</div>
+    </div>
+    <div class="sbr-gallery-item sbr-reveal" style="background-image: url('WhatsApp Image 2026-06-11 at 10.51.06 PM (1).jpeg');">
+      <div class="sbr-gallery-label">Dining Area</div>
+    </div>
+  </div>
+
+  <!-- CTA Strip -->
+  <div class="sbr-cta">
+    <div class="sbr-cta-text">
+      <h3>Book Your Stay at Silverbill Resorts</h3>
+      <p>Contact us at <strong>Sankpal Café</strong> — your exclusive booking center in Belagavi</p>
+      <p class="sbr-cta-addr">
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Silverbill Resorts Private Limited Ilava Village,Badagunda, Road, Ganeshgudi, Dandeli, Karnataka 581325
+      </p>
+    </div>
+    <div class="sbr-cta-btns">
+      <a href="https://wa.me/916363333749?text=Hi%2C%20I%20would%20like%20to%20book%20a%20stay%20at%20Silverbill%20Resorts%20through%20Sankpal%20Café" 
+         class="sbr-btn sbr-btn-whatsapp" target="_blank" rel="noopener">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp to Book
+      </a>
+      <a href="tel:+916363333749" class="sbr-btn sbr-btn-call">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.14 6.14l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ===== END OF HTML ===== -->
+
+
+<!-- ===== PASTE THIS CSS IN YOUR <head> OR STYLESHEET ===== -->
+<style>
+
+/* ── Resort Partner Section ── */
+.sbr-section {
+  font-family: 'Georgia', 'Palatino Linotype', serif;
+  background:
+    linear-gradient(180deg, #130b07 0%, #201108 48%, #120d08 100%);
+  color: #f5ede0;
+  padding: 78px 24px 66px;
+  position: relative;
+  overflow: hidden;
+}
+
+.sbr-section > .sbr-header,
+.sbr-section > .sbr-hero,
+.sbr-section > .sbr-cards,
+.sbr-section > .sbr-gallery,
+.sbr-section > .sbr-cta {
+  max-width: 1160px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* subtle texture overlay */
+.sbr-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(245,217,138,0.04), transparent 22%, transparent 78%, rgba(103,137,75,0.06)),
+    radial-gradient(ellipse at 18% 0%, rgba(200,145,42,0.14) 0%, transparent 58%),
+    radial-gradient(ellipse at 80% 100%, rgba(72,110,52,0.14) 0%, transparent 62%);
+  pointer-events: none;
+}
+
+/* Header */
+.sbr-header {
+  text-align: center;
+  margin-bottom: 38px;
+  position: relative;
+  z-index: 1;
+}
+
+.sbr-eyebrow {
+  display: inline-block;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c8912a;
+  border: 1px solid rgba(200,145,42,0.4);
+  background: rgba(255,255,255,0.035);
+  padding: 7px 20px;
+  border-radius: 20px;
+  margin-bottom: 16px;
+}
+
+.sbr-title {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 700;
+  color: #f5ede0;
+  margin: 0 0 8px;
+  letter-spacing: 1px;
+  line-height: 1.05;
+}
+
+.sbr-subtitle {
+  font-size: 16px;
+  color: #c8912a;
+  font-style: italic;
+  margin: 0 0 24px;
+}
+
+.sbr-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+.sbr-divider span {
+  display: block;
+  width: 60px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #c8912a);
+}
+.sbr-divider span:last-child {
+  background: linear-gradient(to left, transparent, #c8912a);
+}
+.sbr-divider i {
+  color: #c8912a;
+  font-style: normal;
+  font-size: 13px;
+}
+
+/* Hero Banner */
+.sbr-hero {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(12,22,14,0.93) 0%, rgba(13,27,16,0.78) 46%, rgba(13,27,16,0.36) 100%),
+    url('WhatsApp Image 2026-06-11 at 10.51.07 PM (6).jpeg');
+  background-size: cover;
+  background-position: center;
+  padding: 62px 44px;
+  margin-bottom: 36px;
+  border: 1px solid rgba(245,217,138,0.28);
+  box-shadow: 0 26px 70px rgba(0,0,0,0.32);
+  z-index: 1;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.sbr-hero::after {
+  content: '';
+  position: absolute;
+  inset: 16px;
+  border: 1px solid rgba(245,217,138,0.16);
+  pointer-events: none;
+}
+
+.sbr-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: 
+    linear-gradient(180deg, rgba(0,0,0,0.08), rgba(0,0,0,0.42)),
+    radial-gradient(ellipse at 0% 50%, rgba(64,119,69,0.34) 0%, transparent 56%),
+    radial-gradient(ellipse at 100% 50%, rgba(200,145,42,0.18) 0%, transparent 58%);
+  pointer-events: none;
+}
+
+.sbr-hero-content { position: relative; z-index: 1; }
+
+.sbr-resort-name {
+  font-size: clamp(28px, 4.5vw, 48px);
+  font-weight: 700;
+  color: #f5d98a;
+  margin: 0 0 12px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  line-height: 1.08;
+}
+
+.sbr-resort-loc {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  color: #c8e8b0;
+  margin: 0 0 12px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+.sbr-resort-tag {
+  font-size: 14px;
+  color: rgba(245,237,224,0.82);
+  font-style: italic;
+  margin: 0;
+}
+
+.sbr-stars {
+  position: relative;
+  z-index: 1;
+  background: rgba(12, 12, 8, 0.56);
+  border: 1px solid rgba(245,217,138,0.36);
+  border-radius: 8px;
+  padding: 16px 24px;
+  text-align: center;
+  flex-shrink: 0;
+  backdrop-filter: blur(8px);
+}
+.sbr-stars span {
+  display: block;
+  color: #f5d98a;
+  font-size: 18px;
+  letter-spacing: 3px;
+}
+.sbr-stars small {
+  display: block;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #c8912a;
+  margin-top: 4px;
+}
+
+/* Feature Cards */
+.sbr-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+.sbr-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.065), rgba(255,255,255,0.028));
+  border: 1px solid rgba(245,217,138,0.18);
+  border-radius: 8px;
+  padding: 30px 24px 26px;
+  box-shadow: 0 18px 42px rgba(0,0,0,0.18);
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sbr-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(200,145,42,0.55);
+  background: rgba(200,145,42,0.07);
+  box-shadow: 0 22px 52px rgba(0,0,0,0.26);
+}
+
+.sbr-card-icon {
+  width: 52px;
+  height: 52px;
+  background: rgba(200,145,42,0.12);
+  border: 1px solid rgba(200,145,42,0.3);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  color: #c8912a;
+  transition: background 0.3s ease;
+}
+.sbr-card:hover .sbr-card-icon {
+  background: rgba(200,145,42,0.22);
+}
+
+.sbr-card h4 {
+  font-size: 17px;
+  font-weight: 700;
+  color: #f5d98a;
+  margin: 0 0 14px;
+  letter-spacing: 0.5px;
+}
+
+.sbr-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sbr-list li {
+  font-size: 13.5px;
+  color: rgba(245,237,224,0.75);
+  padding: 5px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  font-family: 'Trebuchet MS', sans-serif;
+  padding-left: 14px;
+  position: relative;
+}
+.sbr-list li::before {
+  content: '>';
+  position: absolute;
+  left: 0;
+  color: #c8912a;
+  font-size: 16px;
+  line-height: 1;
+  top: 5px;
+}
+.sbr-list li:last-child { border-bottom: none; }
+
+/* Gallery */
+.sbr-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+  margin-bottom: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+.sbr-gallery-item {
+  aspect-ratio: 4/3;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(200,145,42,0.2);
+  box-shadow: 0 16px 36px rgba(0,0,0,0.2);
+  transition: transform 0.35s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sbr-gallery-item::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,10,5,0.75) 0%, transparent 60%);
+  transition: opacity 0.3s ease;
+}
+
+.sbr-gallery-item:hover {
+  transform: scale(1.03);
+  border-color: rgba(200,145,42,0.55);
+  box-shadow: 0 22px 46px rgba(0,0,0,0.3);
+}
+
+.sbr-gallery-label {
+  position: absolute;
+  bottom: 10px;
+  left: 12px;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #f5d98a;
+}
+
+/* CTA Strip */
+.sbr-cta {
+  background:
+    linear-gradient(135deg, rgba(200,145,42,0.18) 0%, rgba(71,105,55,0.12) 100%);
+  border: 1px solid rgba(245,217,138,0.32);
+  border-radius: 8px;
+  padding: 36px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 52px rgba(0,0,0,0.2);
+}
+
+.sbr-cta-text h3 {
+  font-size: clamp(18px, 2.5vw, 24px);
+  color: #f5d98a;
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.sbr-cta-text p {
+  font-size: 14px;
+  color: rgba(245,237,224,0.75);
+  margin: 0 0 4px;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+.sbr-cta-text p strong { color: #c8912a; }
+
+.sbr-cta-addr {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px !important;
+  color: rgba(200,165,100,0.7) !important;
+}
+
+.sbr-cta-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+.sbr-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: 50px;
+  font-family: 'Trebuchet MS', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+}
+
+.sbr-btn:hover { transform: translateY(-2px); opacity: 0.93; }
+.sbr-btn:active { transform: scale(0.97); }
+
+.sbr-btn-whatsapp {
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 4px 18px rgba(37,211,102,0.3);
+}
+
+.sbr-btn-call {
+  background: transparent;
+  color: #f5d98a;
+  border: 1.5px solid rgba(200,145,42,0.6);
+}
+.sbr-btn-call:hover { background: rgba(200,145,42,0.12); }
+
+/* Scroll reveal */
+.sbr-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.sbr-reveal.sbr-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger delay */
+.sbr-cards .sbr-card:nth-child(1) { transition-delay: 0s; }
+.sbr-cards .sbr-card:nth-child(2) { transition-delay: 0.1s; }
+.sbr-cards .sbr-card:nth-child(3) { transition-delay: 0.2s; }
+.sbr-gallery .sbr-gallery-item:nth-child(1) { transition-delay: 0s; }
+.sbr-gallery .sbr-gallery-item:nth-child(2) { transition-delay: 0.08s; }
+.sbr-gallery .sbr-gallery-item:nth-child(3) { transition-delay: 0.16s; }
+.sbr-gallery .sbr-gallery-item:nth-child(4) { transition-delay: 0.24s; }
+
+/* ── Responsive ── */
+@media (max-width: 680px) {
+  .sbr-section { padding: 50px 16px 44px; }
+  .sbr-eyebrow { max-width: 100%; letter-spacing: 2px; line-height: 1.5; }
+  .sbr-hero {
+    padding: 34px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    border-radius: 8px;
+    min-height: 360px;
+    background-position: center right;
+  }
+  .sbr-resort-loc,
+  .sbr-cta-addr { align-items: flex-start; line-height: 1.5; }
+  .sbr-stars { width: 100%; }
+  .sbr-cards { grid-template-columns: 1fr; }
+  .sbr-card { padding: 22px 18px; }
+  .sbr-cta { padding: 24px 20px; flex-direction: column; align-items: stretch; border-radius: 8px; }
+  .sbr-cta-btns { width: 100%; }
+  .sbr-btn { width: 100%; min-height: 48px; justify-content: center; }
+  .sbr-gallery { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 380px) {
+  .sbr-gallery { grid-template-columns: 1fr; }
+  .sbr-cards { grid-template-columns: 1fr; }
+}
+
+</style>
+
+
+<!-- ===== PASTE THIS JS BEFORE </body> ===== -->
+<script>
+(function () {
+  var items = document.querySelectorAll('.sbr-reveal');
+  if (!items.length) return;
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('sbr-visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  items.forEach(function (el) { io.observe(el); });
+})();
+</script>
+
+
+<!-- RESORT PARTNER -->
+<!-- <section class="home-resort">
+  <div class="home-resort-image fade-up"></div>
+  <div class="home-resort-copy fade-up">
+    <span class="section-label">Explore Our Other Destinations</span>
+    <h2 class="section-title">Silverbill Resorts Pvt Ltd - Ganeshgudi, Dandeli</h2>
+    <div class="gold-divider"></div>
+    <p class="section-desc">Experience nature, comfort, and adventure with premium rooms, geodesic domes, wooden cottages, buffet dining, pool time, river activities, trekking, rain dance, and campfire experiences.</p>
+    <div class="home-tag-list">
+      <span>Premium Rooms</span>
+      <span>Kayaking</span>
+      <span>Swimming Pool</span>
+      <span>Campfire</span>
+    </div>
+    <div class="hero-btns home-resort-actions">
+      <a href="booking.html" class="btn-primary">Book Resort</a>
+      <a href="tel:+916363333749" class="btn-outline dark-outline">Call Now</a>
+    </div>
+  </div>
+</section> -->
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand fade-up">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Authentic Flavors, Memorable Celebrations</span>
+      <p>A beloved pure veg family restaurant and event venue on NH-4, Belagavi. Serving authentic Indian cuisine with warmth.</p>
+      <div class="contact-social" style="margin-top:24px;">
+        <a href="https://www.instagram.com/sankpalcafe/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.3" cy="6.7" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://www.google.com/search?q=sankpal+cafe+-+pure+veg+family+restaurant+belagavi+photos&oq=&gs_lcrp=EgZjaHJvbWUqBggBEEUYOzIGCAAQRRg5MgYIARBFGDsyBggCECMYJzINCAMQABiDARixAxiABDIGCAQQABgDMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg90gEIMTU1NmowajSoAgCwAgE&sourceid=chrome&ie=UTF-8" class="social-btn social-btn-google" aria-label="Google" target="_blank" rel="noopener">
+          <svg class="social-icon google-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.8 3-4.4 3-7.3z"></path>
+            <path d="M12 22c2.7 0 5-0.9 6.6-2.5L15.4 17c-.9.6-2 .9-3.4.9-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6C4.7 19.7 8.1 22 12 22z"></path>
+            <path d="M6.4 13.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.6H3.1C2.4 8.9 2 10.4 2 12s.4 3.1 1.1 4.4l3.3-2.6z"></path>
+            <path d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.9-2.9C16.9 3 14.7 2 12 2 8.1 2 4.7 4.3 3.1 7.6l3.3 2.6c.8-2.3 3-4.1 5.6-4.1z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <!-- <li><a href="reviews.html">Reviews</a></li> -->
+      </ul>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="services.html">Dine-In Restaurant</a></li>
+        <li><a href="services.html">Takeaway &amp; Delivery</a></li>
+        <li><a href="services.html">Catering Services</a></li>
+        <li><a href="booking.html">Heritage Hall Booking</a></li>
+        <li><a href="booking.html">Birthday Parties</a></li>
+        <li><a href="booking.html">Corporate Events</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Sankpal Cafe. All rights reserved.</p>
+    <p>Best Pure Veg Restaurant in Belagavi</p>
+  </div>
+</footer>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

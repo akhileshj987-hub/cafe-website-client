@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Heritage Hall | Sankpal Cafe Belagavi</title>
+<meta name="description" content="Best Pure Veg Restaurant in Belagavi. Authentic Indian cuisine, family dining, catering services, and Heritage Hall booking for events and celebrations. NH-4, Belagavi.">
+<meta name="keywords" content="Best Pure Veg Restaurant in Belagavi, Heritage Hall Booking in Belagavi, Sankpal Cafe, vegetarian restaurant Belagavi, wedding catering Belagavi, event hall Belagavi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <img class="nav-logo-img" src="SANKPAL_CAFE_LOGO-removebg-preview.png" alt="Sankpal Cafe Logo">
+    <div class="nav-logo-text">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Pure Veg · Heritage Hall</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <!-- <li><a href="reviews.html">Reviews</a></li> -->
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+    <a href="home.html" onclick="closeMenu()">Home</a>
+<a href="about.html" onclick="closeMenu()">About</a>
+  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="menu.html" onclick="closeMenu()">Menu</a>
+  <a href="gallery.html" onclick="closeMenu()">Gallery</a>
+  <!-- <a href="reviews.html" onclick="closeMenu()">Reviews</a> -->
+  <a href="booking.html" onclick="closeMenu()">Book Now</a>
+</div>
+
+<main class="page-content">
+<section id="booking">
+  <div class="booking-bg"></div>
+  <div class="booking-inner">
+    <div class="booking-info fade-up">
+      <span class="section-label">Heritage Hall</span>
+      <h2 class="section-title">Celebrate Your <em>Special Moments</em> With Us</h2>
+      <div class="gold-divider"></div>
+      <p class="section-desc">Sankpal Heritage Hall, an elegant venue designed to host weddings, engagements, birthday parties, anniversaries, corporate events, family gatherings, and other special occasions. With spacious interiors, modern amenities, and dedicated service, we help make every celebration truly memorable.</p>
+      <div class="booking-hall-gallery" aria-label="Sankpal Heritage Hall photos">
+        <img src="hall.jpeg" alt="Sankpal Heritage Hall seating arrangement" loading="lazy">
+        <img src="hallset.jpg" alt="Decorated Heritage Hall event setup" loading="lazy">
+        <img src="intgreen.jpg" alt="Heritage Hall interior view" loading="lazy">
+      </div>
+      <div class="booking-features">
+        <div class="booking-feat"><span class="feat-dot"></span> Birthday Parties &amp; Anniversaries</div>
+        <div class="booking-feat"><span class="feat-dot"></span> Engagement &amp; Kitty Parties</div>
+        <div class="booking-feat"><span class="feat-dot"></span> Corporate Meetings &amp; Seminars</div>
+        <div class="booking-feat"><span class="feat-dot"></span> Family &amp; Community Gatherings</div>
+        <div class="booking-feat"><span class="feat-dot"></span> In-house Pure Veg Catering</div>
+        <div class="booking-feat"><span class="feat-dot"></span> Dedicated Event Coordinator</div>
+      </div>
+    </div>
+    <div class="booking-form-wrap fade-up">
+      <div class="form-title">Request a Booking</div>
+      <div class="form-sub">We'll get back to you within 24 hours</div>
+      <div class="form-row">
+        <div class="form-group"><label>Your Name</label><input type="text" placeholder="Full name"></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>Event Type</label><select><option value="">Select event</option><option>Birthday Party</option><option>Anniversary</option><option>Engagement Ceremony</option><option>Kitty Party</option><option>Corporate Meeting</option><option>Family Gathering</option><option>Community Event</option><option>Other</option></select></div>
+        <div class="form-group"><label>Guest Count</label><input type="number" placeholder="No. of guests"></div>
+      </div>
+      <div class="form-group"><label>Event Date</label><input type="date"></div>
+      <div class="form-group"><label>Message / Special Requirements</label><textarea placeholder="Tell us about your event, dietary needs, or any special arrangements..."></textarea></div>
+      <button class="btn-submit" onclick="submitBooking()">Send Enquiry</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand fade-up">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Authentic Flavors, Memorable Celebrations</span>
+      <p>A beloved pure veg family restaurant and event venue on NH-4, Belagavi. Serving authentic Indian cuisine with warmth.</p>
+      <div class="contact-social" style="margin-top:24px;">
+        <a href="https://www.instagram.com/sankpalcafe/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.3" cy="6.7" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://www.google.com/search?q=sankpal+cafe+-+pure+veg+family+restaurant+belagavi+photos&oq=&gs_lcrp=EgZjaHJvbWUqBggBEEUYOzIGCAAQRRg5MgYIARBFGDsyBggCECMYJzINCAMQABiDARixAxiABDIGCAQQABgDMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg90gEIMTU1NmowajSoAgCwAgE&sourceid=chrome&ie=UTF-8" class="social-btn social-btn-google" aria-label="Google" target="_blank" rel="noopener">
+          <svg class="social-icon google-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.8 3-4.4 3-7.3z"></path>
+            <path d="M12 22c2.7 0 5-0.9 6.6-2.5L15.4 17c-.9.6-2 .9-3.4.9-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6C4.7 19.7 8.1 22 12 22z"></path>
+            <path d="M6.4 13.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.6H3.1C2.4 8.9 2 10.4 2 12s.4 3.1 1.1 4.4l3.3-2.6z"></path>
+            <path d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.9-2.9C16.9 3 14.7 2 12 2 8.1 2 4.7 4.3 3.1 7.6l3.3 2.6c.8-2.3 3-4.1 5.6-4.1z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <!-- <li><a href="reviews.html">Reviews</a></li> -->
+      </ul>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="services.html">Dine-In Restaurant</a></li>
+        <li><a href="services.html">Takeaway &amp; Delivery</a></li>
+        <li><a href="services.html">Catering Services</a></li>
+        <li><a href="booking.html">Heritage Hall Booking</a></li>
+        <li><a href="booking.html">Birthday Parties</a></li>
+        <li><a href="booking.html">Corporate Events</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Sankpal Cafe. All rights reserved.</p>
+    <p>Best Pure Veg Restaurant in Belagavi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

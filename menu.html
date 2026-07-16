@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Sankpal Cafe Belagavi</title>
+<meta name="description" content="Best Pure Veg Restaurant in Belagavi. Authentic Indian cuisine, family dining, catering services, and Heritage Hall booking for events and celebrations. NH-4, Belagavi.">
+<meta name="keywords" content="Best Pure Veg Restaurant in Belagavi, Heritage Hall Booking in Belagavi, Sankpal Cafe, vegetarian restaurant Belagavi, wedding catering Belagavi, event hall Belagavi">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <img class="nav-logo-img" src="SANKPAL_CAFE_LOGO-removebg-preview.png" alt="Sankpal Cafe Logo">
+    <div class="nav-logo-text">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Pure Veg · Heritage Hall</span>
+    </div>
+  </div>
+  <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <!-- <li><a href="reviews.html">Reviews</a></li> -->
+    <li><a href="booking.html" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+    <a href="home.html" onclick="closeMenu()">Home</a>
+<a href="about.html" onclick="closeMenu()">About</a>
+  <a href="services.html" onclick="closeMenu()">Services</a>
+  <a href="menu.html" onclick="closeMenu()">Menu</a>
+  <a href="gallery.html" onclick="closeMenu()">Gallery</a>
+  <!-- <a href="reviews.html" onclick="closeMenu()">Reviews</a> -->
+  <a href="booking.html" onclick="closeMenu()">Book Now</a>
+</div>
+
+<main class="page-content">
+<section id="menu">
+  <div style="text-align:center;">
+    <span class="section-label">What We Serve</span>
+    <h2 class="section-title">Our <em>Menu</em></h2>
+    <div class="gold-divider center"></div>
+    <p class="section-desc" style="margin:0 auto;">Authentic Indian flavours crafted fresh daily — explore our curated categories.</p>
+  </div>
+  <div class="menu-tabs-wrap">
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-cat="south"><span class="tab-icon">🥞</span><span>South Indian</span></button>
+      <button class="menu-tab" data-cat="north"><span class="tab-icon">🍛</span><span>North Indian</span></button>
+      <button class="menu-tab" data-cat="chinese"><span class="tab-icon">🍜</span><span>Chinese</span></button>
+      <button class="menu-tab" data-cat="juices"><span class="tab-icon"></span><span>🥪Sandwich & 🥤Juices</span></button>
+      <button class="menu-tab" data-cat="chats"><span class="tab-icon">🌮</span><span>Snacks & Beverages</span></button>
+      <button class="menu-tab" data-cat="View-Full-Menu"><span class="tab-icon">🡻</span><span>View Full Menu</span></button>
+    </div>
+  </div>
+  <div class="menu-items-wrap">
+    <!-- South Indian -->
+    <div class="menu-category active" id="cat-south">
+      <div class="menu-items-grid">
+        <div class="mi-card"><div class="mi-img-wrap"><img src="19 JOLADA WADE (4PC).png" alt="Benne Masala Dosa" loading="lazy"><span class="mi-badge">Popular</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Jolada Wade</h3><p class="mi-desc">Crispy jowar flour fritters seasoned with traditional Karnataka spices for a delicious crunch.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="30 SCHEZWAN CHEESE MASALA DOSA.png" alt="Idli Sambar" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Schezwan Cheese Masala Dosa</h3><p class="mi-desc">Crispy dosa stuffed with spicy Schezwan sauce, melted cheese, and flavorful potato masala.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="20 MISAL PAV.png" alt="Medu Vada" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Misal Pav</h3><p class="mi-desc">A classic Maharashtrian dish of spicy sprout curry topped with crunchy farsan, served with soft, buttered pav.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="24 PURI KURMA (4PC).png" alt="MISAL PAV" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Kurma Puri</h3><p class="mi-desc">Fluffy puris served with a rich, creamy vegetable kurma made with aromatic Indian spices.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="kara-paniyaram-paddu.webp" alt="PURI KURMA" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Paddu</h3><p class="mi-desc">Soft and fluffy rice-lentil dumplings, golden on the outside and served with fresh chutney.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="26 BENNE MASALA DOSA.png" alt="ONION UTTAPPA" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Benne Masala Dosa</h3><p class="mi-desc">Golden, butter-roasted dosa filled with authentic spiced potato masala for a rich and satisfying taste.</p></div></div>
+      </div>
+    </div>
+    <!-- North Indian -->
+    <div class="menu-category" id="cat-north">
+      <div class="menu-items-grid">
+        <div class="mi-card"><div class="mi-img-wrap"><img src="136 SANKPLA SPECIAL.png" alt="Dal Kolhapuri" loading="lazy"><span class="mi-badge">Popular</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Sankpal Special</h3><p class="mi-desc">A signature house specialty featuring fresh vegetables cooked in a rich, creamy, and aromatic gravy with authentic Indian spices.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="111 VEG MARATHA.png" alt="Paneer Butter Masala" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Veg Maratha</h3><p class="mi-desc">Mixed vegetables simmered in a spicy Maharashtrian-style gravy, bursting with bold flavors and traditional spices.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="145 BUTTER GARLIC NAAN.png" alt="Jeera Rice" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Butter Garlic naan</h3><p class="mi-desc">Soft, freshly baked naan brushed with melted butter and topped with fragrant garlic for a perfect accompaniment.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="156 PANEER CHEESE PARATHA.png" alt="CHEESE PARATHA" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Paneer cheese paratha</h3><p class="mi-desc">Golden, crispy paratha generously stuffed with fresh paneer and gooey cheese, served hot with curd and pickle.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="168 VEG BIRYANI.png" alt="MALAI KOFTA" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Veg biryani</h3><p class="mi-desc">Fragrant basmati rice layered with fresh vegetables, herbs, and aromatic spices, cooked to perfection for a flavorful experience.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="167 PALAK RICE.png" alt="GARLIC NAAN" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Palak rice</h3><p class="mi-desc">Soft paneer and vegetable dumplings served in a rich, creamy tomato-based gravy, delicately flavored with aromatic spices for a luxurious taste.</p></div></div>
+      </div>
+    </div>
+    <!-- Chinese -->
+    <div class="menu-category" id="cat-chinese">
+      <div class="menu-items-grid">
+        <div class="mi-card"><div class="mi-img-wrap"><img src="BUTTER GARLIC PANEER.png" alt="Veg Fried Rice" loading="lazy"><span class="mi-badge">Popular</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Butter Garlic Paneer</h3><p class="mi-desc">Tender paneer tossed in a rich butter garlic sauce with aromatic herbs and spices.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="HONEY POTATO CRISPY CHILLY.png" alt="Veg Hakka Noodles" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Honey Potato Crispy Chilly</h3><p class="mi-desc">Crispy potato strips coated in a sweet, spicy honey chilli glaze for the perfect balance of flavors.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="BABYCORN CRISPY.png" alt="VEG CHEESE GRILL SANDWICH" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Babycorn crispy</h3><p class="mi-desc">Golden-fried baby corn tossed with flavorful spices, garlic, and fresh herbs for a crunchy delight.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="MANCHOW SOUP.png" alt="GOBI 65" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Manchow Soup</h3><p class="mi-desc">A spicy Indo-Chinese vegetable soup topped with crispy fried noodles for added crunch.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="BURNT GARLIC FRIED RICE.png" alt="LEMON CORIANDER SOUP" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Burnt Garlic Fried Rice</h3><p class="mi-desc">Wok-tossed rice infused with the rich aroma of burnt garlic, fresh vegetables, and savory seasonings.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="TRIPLE SCHEZWAN FRIED RICE.png" alt="MUSHROOM CHILLY" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Triple Schezwan Fried Rice</h3><p class="mi-desc">A hearty combination of Schezwan fried rice, noodles, and spicy gravy, loaded with bold Indo-Chinese flavors.</p></div></div>
+      </div>
+    </div>
+    <!-- Chats -->
+    <div class="menu-category" id="cat-chats">
+      <div class="menu-items-grid">
+        <div class="mi-card"><div class="mi-img-wrap"><img src="42 BHAJJI (4PC).png" alt="Pani Puri" loading="lazy"><span class="mi-badge">Popular</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Bhajji</h3><p class="mi-desc">Crispy, golden fritters made with fresh vegetables and gram flour, served hot with chutney.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="45 GIRMIT.png" alt="Bhel Puri" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Girmit</h3><p class="mi-desc">A spicy North Karnataka snack made with puffed rice, fresh vegetables, and flavorful masala.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="vadapav.png" alt="Sev Puri" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Vada Pav</h3><p class="mi-desc">A crispy spiced potato fritter tucked inside a soft pav, served with chutneys and fried green chilli.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="lemon tea.jpeg" alt="Dahi Puri" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Lemon Tea</h3><p class="mi-desc">Refreshing black tea infused with fresh lemon for a light and zesty flavor.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="Bournvita.jpeg" alt="Misal Pav" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Bournvita</h3><p class="mi-desc">A rich, creamy chocolate malt drink served hot or cold for a comforting treat.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="Filter Coffee.jpeg" alt="Samosa Chaat" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Filter Coffee</h3><p class="mi-desc">Authentic South Indian filter coffee brewed to perfection with rich decoction and creamy milk.</p></div></div>
+      </div>
+    </div>
+    <!-- Juices -->
+    <div class="menu-category" id="cat-juices">
+      <div class="menu-items-grid">
+        <div class="mi-card"><div class="mi-img-wrap"><img src="VEG CHEESE GRILL SANDWICH.png" alt="lemon tea" loading="lazy"><span class="mi-badge">Popular</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Veg Cheese Grill Sandwich</h3><p class="mi-desc">Crispy grilled sandwich loaded with fresh vegetables and melted cheese for a delicious bite.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="PANEER CHEESE GRILL SANDWICH.png" alt="Masala Chai" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Paneer Cheese Grill Sandwich</h3><p class="mi-desc">Grilled sandwich stuffed with marinated paneer, fresh vegetables, and gooey melted cheese.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="mango.jpeg" alt="Cold Coffee" loading="lazy"><span class="mi-badge">Chef's Pick</span></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Mango Milkshake</h3><p class="mi-desc">A rich and creamy milkshake blended with ripe mangoes for a refreshing tropical treat.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="coldcofee.jpeg" alt="BUTTERMILK" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Cold Coffee</h3><p class="mi-desc">Chilled, creamy coffee blended to perfection and served over ice for a refreshing pick-me-up.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="watermillon.jpeg" alt="VANILLA MILKSHAKE" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Watermelon Juice</h3><p class="mi-desc">Freshly squeezed watermelon juice, naturally sweet and refreshingly cool for the perfect thirst quencher.</p></div></div>
+        <div class="mi-card"><div class="mi-img-wrap"><img src="chocolate.jpeg" alt="watermelon juice" loading="lazy"></div><div class="mi-body"><div class="mi-top"><div class="mi-veg"><span></span></div><div class="mi-price"></div></div><h3 class="mi-name">Chocolate Milkshake</h3><p class="mi-desc">Smooth and creamy chocolate milkshake made with rich chocolate for an indulgent delight.</p></div></div>
+      </div>
+    </div>
+    <div class="menu-category" id="cat-View-Full-Menu">
+      <div class="menu-items-grid" style="display:flex; justify-content:center;">
+        <div class="pdf">
+            <a href="menu.pdf" target="_blank" class="menu-btn">
+              <span class="tab-icon">🡻</span>
+              <span>View Full Menu</span>
+            </a>
+            <a href="menu.pdf" download class="menu-btn" style="margin-left:15px;">
+            Download PDF
+            </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:52px;">
+    <a href="tel:+916363333749" class="btn-primary">Menu Related — Call Us</a>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand fade-up">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Authentic Flavors, Memorable Celebrations</span>
+      <p>A beloved pure veg family restaurant and event venue on NH-4, Belagavi. Serving authentic Indian cuisine with warmth.</p>
+      <div class="contact-social" style="margin-top:24px;">
+        <a href="https://www.instagram.com/sankpalcafe/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.3" cy="6.7" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://www.google.com/search?q=sankpal+cafe+-+pure+veg+family+restaurant+belagavi+photos&oq=&gs_lcrp=EgZjaHJvbWUqBggBEEUYOzIGCAAQRRg5MgYIARBFGDsyBggCECMYJzINCAMQABiDARixAxiABDIGCAQQABgDMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg90gEIMTU1NmowajSoAgCwAgE&sourceid=chrome&ie=UTF-8" class="social-btn social-btn-google" aria-label="Google" target="_blank" rel="noopener">
+          <svg class="social-icon google-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.8 3-4.4 3-7.3z"></path>
+            <path d="M12 22c2.7 0 5-0.9 6.6-2.5L15.4 17c-.9.6-2 .9-3.4.9-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6C4.7 19.7 8.1 22 12 22z"></path>
+            <path d="M6.4 13.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.6H3.1C2.4 8.9 2 10.4 2 12s.4 3.1 1.1 4.4l3.3-2.6z"></path>
+            <path d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.9-2.9C16.9 3 14.7 2 12 2 8.1 2 4.7 4.3 3.1 7.6l3.3 2.6c.8-2.3 3-4.1 5.6-4.1z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <!-- <li><a href="reviews.html">Reviews</a></li> -->
+      </ul>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="services.html">Dine-In Restaurant</a></li>
+        <li><a href="services.html">Takeaway &amp; Delivery</a></li>
+        <li><a href="services.html">Catering Services</a></li>
+        <li><a href="booking.html">Heritage Hall Booking</a></li>
+        <li><a href="booking.html">Birthday Parties</a></li>
+        <li><a href="booking.html">Corporate Events</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Sankpal Cafe. All rights reserved.</p>
+    <p>Best Pure Veg Restaurant in Belagavi</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand fade-up">
+      <span class="logo-main">Sankpal Cafe</span>
+      <span class="logo-sub">Authentic Flavors, Memorable Celebrations</span>
+      <p>A beloved pure veg family restaurant and event venue on NH-4, Belagavi. Serving authentic Indian cuisine with warmth.</p>
+      <div class="contact-social" style="margin-top:24px;">
+        <a href="https://www.instagram.com/sankpalcafe/" class="social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.3" cy="6.7" r="1"></circle>
+          </svg>
+        </a>
+        <a href="https://www.google.com/search?q=sankpal+cafe+-+pure+veg+family+restaurant+belagavi+photos&oq=&gs_lcrp=EgZjaHJvbWUqBggBEEUYOzIGCAAQRRg5MgYIARBFGDsyBggCECMYJzINCAMQABiDARixAxiABDIGCAQQABgDMgYIBRBFGDwyBggGEEUYPDIGCAcQRRg90gEIMTU1NmowajSoAgCwAgE&sourceid=chrome&ie=UTF-8" class="social-btn social-btn-google" aria-label="Google" target="_blank" rel="noopener">
+          <svg class="social-icon google-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4c-.2 1.2-.9 2.3-2 3v2.5h3.2c1.9-1.8 3-4.4 3-7.3z"></path>
+            <path d="M12 22c2.7 0 5-0.9 6.6-2.5L15.4 17c-.9.6-2 .9-3.4.9-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6C4.7 19.7 8.1 22 12 22z"></path>
+            <path d="M6.4 13.8c-.2-.6-.3-1.2-.3-1.8s.1-1.2.3-1.8V7.6H3.1C2.4 8.9 2 10.4 2 12s.4 3.1 1.1 4.4l3.3-2.6z"></path>
+            <path d="M12 6.1c1.5 0 2.8.5 3.8 1.5l2.9-2.9C16.9 3 14.7 2 12 2 8.1 2 4.7 4.3 3.1 7.6l3.3 2.6c.8-2.3 3-4.1 5.6-4.1z"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Our Services</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <!-- <li><a href="reviews.html">Reviews</a></li> -->
+      </ul>
+    </div>
+    <div class="footer-col fade-up">
+      <h5>Services</h5>
+      <ul>
+        <li><a href="services.html">Dine-In Restaurant</a></li>
+        <li><a href="services.html">Takeaway &amp; Delivery</a></li>
+        <li><a href="services.html">Catering Services</a></li>
+        <li><a href="booking.html">Heritage Hall Booking</a></li>
+        <li><a href="booking.html">Birthday Parties</a></li>
+        <li><a href="booking.html">Corporate Events</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Sankpal Cafe. All rights reserved.</p>
+    <p>Best Pure Veg Restaurant in Belagavi</p>
+  </div>
+</footer>
